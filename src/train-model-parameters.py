@@ -108,7 +108,7 @@ def parse_args():
     parser.add_argument("--training_data", dest='training_data',
                         type=str)
     parser.add_argument("--reg_rate", dest='reg_rate',
-                        type=float, default=0.01)
+                        type=float, default=0.1)
     parser.add_argument("--metrics_output", dest='metrics_output',
                         type=str, default=None)
 
@@ -122,7 +122,7 @@ def parse_args():
 if __name__ == "__main__":
     # add space in logs
     print("\n\n")
-    print("*" * 50)
+    print("*" * 60)
 
     # parse args
     args = parse_args()
@@ -131,5 +131,5 @@ if __name__ == "__main__":
     main(args)
 
     # add space in logs
-    print("*" * 50)
+    print("*" * 60)
     print("\n\n")
